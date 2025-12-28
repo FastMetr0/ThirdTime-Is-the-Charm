@@ -26,66 +26,9 @@ const NODE_RADIUS = 40;
 // DYNAMIC GRAPH DATA
 // =======================
 
-let nodes = [
-  { id: "Cairo",     x: 60,  y: 260 },
-  { id: "Damietta",  x: 160, y: 80 }, 
-  { id: "Arish",     x: 160, y: 360 }, 
-  { id: "Acre",      x: 300, y: 100 }, 
-  { id: "Gaza",      x: 300, y: 460 }, 
-  { id: "Sidon",     x: 450, y: 1  }, 
-  { id: "Jerusalem", x: 450, y: 460 }, 
-  { id: "Tripoli",   x: 670, y: 1  }, 
-  { id: "Damascus",  x: 640, y: 300 }, 
-  { id: "Homs",      x: 790, y: 70  }, 
-  { id: "Hamah",     x: 780, y: 440 }, 
-  { id: "Aleppo",    x: 880, y: 260 }  
-]
+let nodes = [];
 
-let edges = [
-  { from: "Cairo", to: "Damietta", cost: 2, capacity: 5 },
-  { from: "Cairo", to: "Arish", cost: 6, capacity: 6 },
-  { from: "Cairo", to: "Acre", cost: 9, capacity: 2 },
-
-  { from: "Damietta", to: "Arish", cost: 6, capacity: 4 },
-  { from: "Damietta", to: "Gaza", cost: 7, capacity: 3 },
-  { from: "Damietta", to: "Acre", cost: 9, capacity: 2 },
-
-  { from: "Arish", to: "Gaza", cost: 2, capacity: 6 },
-  { from: "Arish", to: "Jerusalem", cost: 6, capacity: 3 },
-  { from: "Arish", to: "Acre", cost: 7, capacity: 1 },
-  { from: "Arish", to: "Damascus", cost: 10, capacity: 1 },
-
-  { from: "Gaza", to: "Jerusalem", cost: 5, capacity: 6 },
-  { from: "Gaza", to: "Acre", cost: 6, capacity: 3 },
-
-  { from: "Jerusalem", to: "Acre", cost: 3, capacity: 5 },
-  { from: "Jerusalem", to: "Sidon", cost: 7, capacity: 2 },
-  { from: "Jerusalem", to: "Damascus", cost: 6, capacity: 4 },
-  { from: "Jerusalem", to: "Aleppo", cost: 12, capacity: 2 },
-
-  { from: "Acre", to: "Sidon", cost: 3, capacity: 6 },
-  { from: "Acre", to: "Tripoli", cost: 4, capacity: 4 },
-  { from: "Acre", to: "Damascus", cost: 8, capacity: 1 },
-
-  { from: "Sidon", to: "Tripoli", cost: 2, capacity: 6 },
-  { from: "Sidon", to: "Homs", cost: 6, capacity: 2 },
-  { from: "Sidon", to: "Damascus", cost: 7, capacity: 2 },
-
-  { from: "Tripoli", to: "Homs", cost: 4, capacity: 5 },
-  { from: "Tripoli", to: "Hamah", cost: 5, capacity: 2 },
-  { from: "Tripoli", to: "Aleppo", cost: 6, capacity: 2 },
-
-  { from: "Homs", to: "Hamah", cost: 2, capacity: 6 },
-  { from: "Homs", to: "Damascus", cost: 4, capacity: 3 },
-  { from: "Homs", to: "Aleppo", cost: 5, capacity: 3 },
-
-  { from: "Hamah", to: "Damascus", cost: 3, capacity: 3 },
-  { from: "Hamah", to: "Aleppo", cost: 4, capacity: 6 },
-
-  { from: "Damascus", to: "Homs", cost: 4, capacity: 1 },
-  { from: "Damascus", to: "Hamah", cost: 3, capacity: 2 },
-  { from: "Damascus", to: "Aleppo", cost: 2, capacity: 5 }
-];
+let edges = [];
 
 
 function loadGraphFromBackend(graph) {
