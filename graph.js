@@ -99,23 +99,10 @@ function loadGraphFromBackend(graph) {
 // =======================
 // BACKEND NODE ID → UI NAME MAP
 // =======================
-const nodeMap = {
-  0: "Cairo",
-  1: "Damietta",
-  2: "Arish",
-  3: "Gaza",
-  4: "Jerusalem",
-  5: "Acre",
-  6: "Sidon",
-  7: "Tripoli",
-  8: "Homs",
-  9: "Hamah",
-  10: "Damascus",
-  11: "Aleppo"
-};
-// Maps backend numeric node IDs to UI node names
-function mapPath(path) {
-  return path.map(id => nodeMap[id]);
+function mapPath(pathIds) {
+  return pathIds.map(id => {
+    return nodes[id].id; 
+  });
 }
 
 // =======================
