@@ -1,0 +1,474 @@
+{
+  "dijkstra": {
+    "cost": 5,
+    "destination": 11,
+    "path": [
+      0,
+      2,
+      10,
+      11
+    ],
+    "source": 0
+  },
+  "dinic": {
+    "max_flow": 13,
+    "paths": [
+      [
+        0,
+        1,
+        3,
+        4,
+        10,
+        8,
+        11
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        10,
+        11
+      ],
+      [
+        0,
+        1,
+        5,
+        6,
+        8,
+        11
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      [
+        0,
+        2,
+        4,
+        10,
+        11
+      ],
+      [
+        0,
+        2,
+        4,
+        11
+      ],
+      [
+        0,
+        2,
+        5,
+        7,
+        11
+      ],
+      [
+        0,
+        2,
+        10,
+        11
+      ],
+      [
+        0,
+        5,
+        7,
+        11
+      ],
+      [
+        0,
+        5,
+        10,
+        11
+      ]
+    ]
+  },
+  "graph": {
+    "edges": [
+      {
+        "capacity": 5,
+        "cost": 2,
+        "from": "Cairo",
+        "to": "Damietta"
+      },
+      {
+        "capacity": 6,
+        "cost": 1,
+        "from": "Cairo",
+        "to": "Arish"
+      },
+      {
+        "capacity": 2,
+        "cost": 4,
+        "from": "Cairo",
+        "to": "Acre"
+      },
+      {
+        "capacity": 4,
+        "cost": 2,
+        "from": "Damietta",
+        "to": "Arish"
+      },
+      {
+        "capacity": 3,
+        "cost": 2,
+        "from": "Damietta",
+        "to": "Gaza"
+      },
+      {
+        "capacity": 2,
+        "cost": 4,
+        "from": "Damietta",
+        "to": "Acre"
+      },
+      {
+        "capacity": 6,
+        "cost": 1,
+        "from": "Arish",
+        "to": "Gaza"
+      },
+      {
+        "capacity": 3,
+        "cost": 2,
+        "from": "Arish",
+        "to": "Jerusalem"
+      },
+      {
+        "capacity": 1,
+        "cost": 4,
+        "from": "Arish",
+        "to": "Acre"
+      },
+      {
+        "capacity": 1,
+        "cost": 3,
+        "from": "Arish",
+        "to": "Damascus"
+      },
+      {
+        "capacity": 6,
+        "cost": 1,
+        "from": "Gaza",
+        "to": "Jerusalem"
+      },
+      {
+        "capacity": 3,
+        "cost": 3,
+        "from": "Gaza",
+        "to": "Acre"
+      },
+      {
+        "capacity": 5,
+        "cost": 2,
+        "from": "Jerusalem",
+        "to": "Acre"
+      },
+      {
+        "capacity": 2,
+        "cost": 3,
+        "from": "Jerusalem",
+        "to": "Sidon"
+      },
+      {
+        "capacity": 4,
+        "cost": 2,
+        "from": "Jerusalem",
+        "to": "Damascus"
+      },
+      {
+        "capacity": 2,
+        "cost": 6,
+        "from": "Jerusalem",
+        "to": "Aleppo"
+      },
+      {
+        "capacity": 6,
+        "cost": 1,
+        "from": "Acre",
+        "to": "Sidon"
+      },
+      {
+        "capacity": 4,
+        "cost": 2,
+        "from": "Acre",
+        "to": "Tripoli"
+      },
+      {
+        "capacity": 1,
+        "cost": 4,
+        "from": "Acre",
+        "to": "Damascus"
+      },
+      {
+        "capacity": 6,
+        "cost": 1,
+        "from": "Sidon",
+        "to": "Tripoli"
+      },
+      {
+        "capacity": 2,
+        "cost": 3,
+        "from": "Sidon",
+        "to": "Homs"
+      },
+      {
+        "capacity": 2,
+        "cost": 3,
+        "from": "Sidon",
+        "to": "Damascus"
+      },
+      {
+        "capacity": 5,
+        "cost": 1,
+        "from": "Tripoli",
+        "to": "Homs"
+      },
+      {
+        "capacity": 2,
+        "cost": 2,
+        "from": "Tripoli",
+        "to": "Hamah"
+      },
+      {
+        "capacity": 2,
+        "cost": 3,
+        "from": "Tripoli",
+        "to": "Aleppo"
+      },
+      {
+        "capacity": 6,
+        "cost": 1,
+        "from": "Homs",
+        "to": "Hamah"
+      },
+      {
+        "capacity": 3,
+        "cost": 2,
+        "from": "Homs",
+        "to": "Damascus"
+      },
+      {
+        "capacity": 3,
+        "cost": 2,
+        "from": "Homs",
+        "to": "Aleppo"
+      },
+      {
+        "capacity": 3,
+        "cost": 2,
+        "from": "Hamah",
+        "to": "Damascus"
+      },
+      {
+        "capacity": 6,
+        "cost": 1,
+        "from": "Hamah",
+        "to": "Aleppo"
+      },
+      {
+        "capacity": 1,
+        "cost": 3,
+        "from": "Damascus",
+        "to": "Homs"
+      },
+      {
+        "capacity": 2,
+        "cost": 2,
+        "from": "Damascus",
+        "to": "Hamah"
+      },
+      {
+        "capacity": 5,
+        "cost": 1,
+        "from": "Damascus",
+        "to": "Aleppo"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Cairo",
+        "x": 60,
+        "y": 260
+      },
+      {
+        "id": "Damietta",
+        "x": 160,
+        "y": 80
+      },
+      {
+        "id": "Arish",
+        "x": 160,
+        "y": 360
+      },
+      {
+        "id": "Gaza",
+        "x": 300,
+        "y": 460
+      },
+      {
+        "id": "Jerusalem",
+        "x": 450,
+        "y": 460
+      },
+      {
+        "id": "Acre",
+        "x": 300,
+        "y": 100
+      },
+      {
+        "id": "Sidon",
+        "x": 450,
+        "y": 1
+      },
+      {
+        "id": "Tripoli",
+        "x": 670,
+        "y": 1
+      },
+      {
+        "id": "Homs",
+        "x": 790,
+        "y": 70
+      },
+      {
+        "id": "Hamah",
+        "x": 780,
+        "y": 440
+      },
+      {
+        "id": "Damascus",
+        "x": 640,
+        "y": 300
+      },
+      {
+        "id": "Aleppo",
+        "x": 880,
+        "y": 260
+      }
+    ]
+  },
+  "mcmf": {
+    "paths": [
+      {
+        "added_cost": 5,
+        "amount": 1,
+        "nodes": [
+          0,
+          2,
+          10,
+          11
+        ],
+        "unit_cost": 5
+      },
+      {
+        "added_cost": 18,
+        "amount": 3,
+        "nodes": [
+          0,
+          2,
+          4,
+          10,
+          11
+        ],
+        "unit_cost": 6
+      },
+      {
+        "added_cost": 6,
+        "amount": 1,
+        "nodes": [
+          0,
+          2,
+          3,
+          4,
+          10,
+          11
+        ],
+        "unit_cost": 6
+      },
+      {
+        "added_cost": 9,
+        "amount": 1,
+        "nodes": [
+          0,
+          2,
+          3,
+          4,
+          11
+        ],
+        "unit_cost": 9
+      },
+      {
+        "added_cost": 18,
+        "amount": 2,
+        "nodes": [
+          0,
+          5,
+          7,
+          11
+        ],
+        "unit_cost": 9
+      },
+      {
+        "added_cost": 11,
+        "amount": 1,
+        "nodes": [
+          0,
+          1,
+          3,
+          4,
+          11
+        ],
+        "unit_cost": 11
+      },
+      {
+        "added_cost": 22,
+        "amount": 2,
+        "nodes": [
+          0,
+          1,
+          5,
+          7,
+          8,
+          11
+        ],
+        "unit_cost": 11
+      },
+      {
+        "added_cost": 12,
+        "amount": 1,
+        "nodes": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7,
+          8,
+          11
+        ],
+        "unit_cost": 12
+      },
+      {
+        "added_cost": 12,
+        "amount": 1,
+        "nodes": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7,
+          9,
+          11
+        ],
+        "unit_cost": 12
+      }
+    ],
+    "total_cost": 113,
+    "total_flow": 13
+  }
+}
