@@ -48,15 +48,6 @@ function mapPath(pathIds) {
   });
 }
 
-// =======================
-// UPDATE GRAPH DATA FUNCTION
-// =======================
-function updateGraphData(newNodes, newEdges) {
-  nodes = newNodes;
-  edges = newEdges;
-  centerGraph();
-  drawGraph();
-}
 
 // =======================
 // DRAWING HELPERS
